@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Hey+there!+I%27m+Nandan+K+S+%F0%9F%91%8B;Full-Stack+Dev+%7C+MCA+Student+%7C+Intern;Building+AI-Powered+Real-World+Solutions;Published+Researcher+%7C+Hackathon+Winner;Code.+Create.+Innovate." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Hey+there!+I%27m+Nandan+K+S+%F0%9F%91%8B;Full-Stack+Developer+%7C+MCA+Student;Software+Development+Intern+%40+Bandhan;Building+AI-Powered+Real-World+Solutions;Published+Researcher+%7C+Hackathon+Winner;Code.+Create.+Innovate." alt="Typing SVG" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Nandan-k-s-27&label=Profile+Views&color=6366f1&style=flat-square)](https://github.com/Nandan-k-s-27)
 
@@ -10,29 +10,29 @@
 
 ## 👨‍💻 About Me
 
-I'm **Nandan K S** — a passionate **Full-Stack Developer**, **MCA student**, and **Software Development Intern** at **CMR Institute of Technology, Bengaluru**.
+I'm **Nandan K S** — a **Full-Stack Developer** and **MCA Student** at **CMR Institute of Technology, Bengaluru**, currently working as a **Software Development Intern** at **Bandhan Technologies**.
 
-I build **scalable web applications** and **AI-powered solutions** that solve real-world problems — from real-time video conferencing with on-the-fly meeting summaries, to fully offline voice assistants that keep your data private, to cloud data pipelines on Azure.
+I build **scalable web applications**, **real-time communication platforms**, and **AI-driven solutions** that solve real-world problems — from peer-to-peer audio and video broadcasting platforms to offline voice assistants and enterprise cloud data pipelines on Azure.
 
-I'm captivated by the intersection of **real-time systems**, **AI / NLP**, **cloud data engineering**, and **clean software architecture**. For me, writing great software isn't just about making things work — it's about making them work *beautifully*.
+I'm passionate about the intersection of **real-time distributed systems**, **AI / NLP**, and **clean software architecture**. For me, writing software isn't just about making things work — it's about engineering solutions that are reliable, performant, and intuitive.
 
-> *"Let's build something impactful together."*
+> *"Building scalable systems and meaningful software that makes an impact."*
 
-- 🎓 **MCA Student** — CMR Institute of Technology, Bengaluru (CGPA: 8.88)
-- 💼 **Software Dev Intern** — Bandhan Technologies, Bengaluru *(April 2026 – Ongoing)*
-- 🔭 **Currently building** AI-integrated full-stack applications & cloud data pipelines
-- 🌱 **Exploring** real-time systems, WebRTC, NLP, Azure Data Engineering & AI integration
-- 📰 **Published Researcher** — HearTogether (IJARETY, Vol. 13, Issue 1, 2026, IF: 8.152)
-- 🏆 **Hackathon Winner** — 1st place, Full-Stack E-Commerce Hackathon
-- 💡 **Passionate about** privacy-first tech, developer tools, and elegant UX
-- 🤝 **Open to** collaborations, new opportunities, and interesting ideas
+- 🎓 **Education** — Master of Computer Applications (MCA), CMR Institute of Technology, Bengaluru (CGPA: 8.88)
+- 💼 **Current Role** — Software Development Intern at Bandhan Technologies *(April 2026 – Present)*
+- 🔭 **Currently Building** — Scalable full-stack systems, WebRTC media applications, and Azure data pipelines
+- 🌱 **Exploring & Deepening** — Real-time distributed architecture, AI/NLP pipelines, and cloud data engineering
+- 📰 **Published Researcher** — *HearTogether*, published in IJARETY (Vol. 13, Issue 1, 2026 | Impact Factor: 8.152)
+- 🏆 **Hackathon Winner** — 1st Place at Full-Stack E-Commerce Hackathon (React, Node.js, MongoDB Atlas)
+- 💡 **Interests** — Privacy-first computing, developer tooling, and modern distributed systems
+- 🤝 **Collaboration** — Open to impactful engineering opportunities, open-source projects, and technical discussions
 
 ---
 
 ## 💼 Experience
 
 ### 🏢 Software Development Intern — Bandhan Technologies, Bengaluru
-*April 2026 – Ongoing*
+*April 2026 – Present*
 
 - Designed a proof-of-concept **cloud data warehouse** using **Azure Data Factory** and **Azure Databricks** to automate ingestion, transformation, and storage in a layered (bronze) architecture.
 - Defined **weekday incremental** and **weekend full-load** extraction strategies using watermark columns and change-tracking, orchestrated through scheduled ADF triggers.
@@ -187,15 +187,17 @@ I'm captivated by the intersection of **real-time systems**, **AI / NLP**, **clo
 
 ## 🏆 Certifications & Achievements
 
-| Achievement | Details |
+| Category / Event | Details |
 |---|---|
-| 🥇 **Hackathon Winner** | 1st place — Full-Stack E-Commerce Hackathon; built React + Node.js + MongoDB Atlas platform end-to-end |
-| 🚀 **MSME Hackathon** | Advanced to college round with **"Waste2Worth"** — sustainable waste management & carbon footprint reduction |
-| 💻 **ByteBattle 2026** | Participated in *The Ultimate Coding Showdown* organized by InfoTechiezz via Unstop |
-| 🌐 **Tata Elxsi Teleport S3** | Participated in Tata Elxsi's *Teleport Season 3* Hackathon |
-| 🎤 **Project Exhibition** | Presented **YouTube AI Analyzer** & **SmartMeet** at Department-level Project Exhibition |
-| 📜 **Learn Java Programming** | Beginner to Master — Udemy |
-| 🤖 **Machine Learning Course** | Infosys Springboard |
+| 🥇 **Hackathon Winner** | **1st Place** — Full-Stack E-Commerce Hackathon; designed and delivered an end-to-end platform using React (Vite), Node.js, Express, and MongoDB Atlas |
+| 🚀 **MSME Hackathon** | Advanced to the college round with **"Waste2Worth"**, focused on reducing carbon footprints through sustainable waste management |
+| 💻 **ByteBattle 2026** | Competed in *The Ultimate Coding Showdown* organized by InfoTechiezz via Unstop, showcasing problem-solving and competitive programming skills |
+| 🌐 **Tata Elxsi Teleport S3** | Participated in Tata Elxsi's *Teleport Season 3* Hackathon, collaborating on innovative, technology-driven solutions |
+| 🎤 **Project Exhibition** | Showcased **SmartMeet** and **YouTube AI Analyzer** at the Department-level Project Exhibition |
+| 📜 **Java Certification** | *Learn Java Programming: Beginner to Master* — Udemy |
+| 🤖 **Machine Learning** | *Machine Learning Course* — Infosys Springboard |
+
+---
 
 ## 📊 GitHub Stats
 
