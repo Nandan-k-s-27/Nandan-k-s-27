@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Hey+there!+I%27m+Nandan+K+S+%F0%9F%91%8B;Full-Stack+Developer+%7C+MCA+Student;Software+Development+Intern+%40+Bandhan;Building+AI-Powered+Real-World+Solutions;Published+Researcher+%7C+Hackathon+Winner;Code.+Create.+Innovate." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=820&lines=Hey+there!+I'm+Nandan+K+S+%F0%9F%91%8B;Software+%26+Data+Engineer+%7C+MCA+Graduate;Microsoft+Certified+Fabric+Data+Engineer+Associate;Azure+Databricks+%E2%80%A2+Lakehouse+Pipelines+%E2%80%A2+AI+Agents;Full-Stack+WebRTC+%26+Real-Time+Systems;Published+Researcher+%7C+Hackathon+Winner" alt="Typing SVG" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Nandan-k-s-27&label=Profile+Views&color=6366f1&style=flat-square)](https://github.com/Nandan-k-s-27)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nandanks.me-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://nandanks.me)
+[![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-Fabric_Data_Engineer_Associate-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://nandanks.me/#certifications)
 
 </div>
 
@@ -10,168 +12,191 @@
 
 ## 👨‍💻 About Me
 
-I'm **Nandan K S** — a **Full-Stack Developer** and **MCA Student** at **CMR Institute of Technology, Bengaluru**, currently working as a **Software Development Intern** at **Bandhan Technologies**.
+I'm **Nandan K S** — a **Software & Data Engineer** and **MCA Graduate** from **CMR Institute of Technology, Bengaluru** (CGPA: 8.88), certified as a **Microsoft Fabric Data Engineer Associate**.
 
-I build **scalable web applications**, **real-time communication platforms**, and **AI-driven solutions** that solve real-world problems — from peer-to-peer audio and video broadcasting platforms to offline voice assistants and enterprise cloud data pipelines on Azure.
+I engineer **cloud data lakehouses**, **AI-powered analytics & BI compilers**, and **resilient real-time full-stack systems** — spanning metadata-driven CDC pipelines on **Azure Databricks & Unity Catalog**, autonomous **LLM & MCP research agents**, and low-latency **React, Next.js & WebRTC** applications.
 
-I'm passionate about the intersection of **real-time distributed systems**, **AI / NLP**, and **clean software architecture**. For me, writing software isn't just about making things work — it's about engineering solutions that are reliable, performant, and intuitive.
+> *"Engineering cloud data lakehouses, AI-powered analytics, and resilient real-time systems."*
 
-> *"Building scalable systems and meaningful software that makes an impact."*
-
-- 🎓 **Education** — Master of Computer Applications (MCA), CMR Institute of Technology, Bengaluru (CGPA: 8.88)
-- 💼 **Current Role** — Software Development Intern at Bandhan Technologies *(April 2026 – Present)*
-- 🔭 **Currently Building** — Scalable full-stack systems, WebRTC media applications, and Azure data pipelines
-- 🌱 **Exploring & Deepening** — Real-time distributed architecture, AI/NLP pipelines, and cloud data engineering
-- 📰 **Published Researcher** — *HearTogether*, published in IJARETY (Vol. 13, Issue 1, 2026 | Impact Factor: 8.152)
+- 🎓 **Education** — MCA (2024–2026, CGPA: 8.88), CMR Institute of Technology, Bengaluru | BCA (2021–2024, CGPA: 7.93), GFGC Thirthahalli
+- 🏅 **Certification** — **Microsoft Certified: Fabric Data Engineer Associate** + **6 Databricks Academy Credentials**
+- 💼 **Experience** — Software Development Intern @ **Bandhan Technologies** *(Apr–Oct 2026)* & Full Stack Developer Intern @ **UnicornReady** *(Jan–Apr 2026)*
+- 📰 **Published Researcher** — *HearTogether*, published in **IJARETY** *(Vol. 13, Issue 1, 2026 | Impact Factor: 8.152)*
 - 🏆 **Hackathon Winner** — 1st Place at Full-Stack E-Commerce Hackathon (React, Node.js, MongoDB Atlas)
-- 💡 **Interests** — Privacy-first computing, developer tooling, and modern distributed systems
-- 🤝 **Collaboration** — Open to impactful engineering opportunities, open-source projects, and technical discussions
+- 📍 **Location & Availability** — Bengaluru, India · Open to **Data & Software Engineering** roles
 
 ---
 
 ## 💼 Experience
 
 ### 🏢 Software Development Intern — Bandhan Technologies, Bengaluru
-*April 2026 – Present*
+*April 2026 – October 2026 · Cloud & Data Engineering*
 
-- Designed a proof-of-concept **cloud data warehouse** using **Azure Data Factory** and **Azure Databricks** to automate ingestion, transformation, and storage in a layered (bronze) architecture.
-- Defined **weekday incremental** and **weekend full-load** extraction strategies using watermark columns and change-tracking, orchestrated through scheduled ADF triggers.
-- Built **Databricks notebooks** for schema validation, file format standardization (Parquet/Delta Lake), data quality checks, and partitioning optimization on **Azure Data Lake Storage Gen2**.
-- Implemented logging, retry mechanisms, and failure notifications for reliable pipeline monitoring via **Azure Monitor** and Databricks job monitoring.
-- Applied security best practices including **Azure RBAC** for workspace access and **Azure Key Vault** for secrets management across the pipeline.
+- Designed a proof-of-concept **cloud data warehouse** using **Azure Data Factory (ADF)** and **Azure Databricks** to automate ingestion, transformation, and storage in a structured **Bronze/Silver** architecture.
+- Defined **weekday incremental** and **weekend full-load** extraction pipelines using watermark columns and change-tracking mechanisms orchestrated via scheduled ADF triggers.
+- Built **Databricks notebooks** for schema validation, file format standardization (**Parquet / Delta Lake**), data quality checks, and partitioning optimization on **Azure Data Lake Storage Gen2 (ADLS Gen2)**.
+- Implemented logging, automated retry mechanisms, and failure alerts via **Azure Monitor** and Databricks job telemetry.
+- Enforced enterprise security best practices including **Azure RBAC** for workspace access governance and **Azure Key Vault** for secrets management.
 
----
+### 🏢 Full Stack Developer Intern — UnicornReady, Bengaluru *(Remote)*
+*January 2026 – April 2026 · Full-Stack Web Engineering*
 
-### 🏢 Full Stack Developer Intern — UnicornReady, Bengaluru
-*January 2026 – April 2026*
-
-- Developed and shipped full-stack features in a remote agile environment, contributing to both **frontend UI components** and **backend API development**.
-- Collaborated with cross-functional teams to design scalable solutions, participated in code reviews, and ensured adherence to project deadlines and performance benchmarks.
-- Integrated **third-party services** and database layers, maintaining clean architecture and structured communication across distributed teams.
+- Developed and shipped full-stack web features in a remote agile sprint environment, building responsive **React** interfaces and **Node.js / Express** RESTful APIs.
+- Collaborated during sprint planning and code reviews to maintain modular component architecture and performance benchmarks.
+- Integrated external service APIs and optimized database queries for reliable client–server data delivery.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**&nbsp;&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Cloud Data & Lakehouse**&nbsp;&nbsp;
+![Azure Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square&logo=microsoft&logoColor=white)
+![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![ADLS Gen2](https://img.shields.io/badge/ADLS_Gen2-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+
+**BI, Analytics & Databases**&nbsp;&nbsp;
+![Power BI](https://img.shields.io/badge/Power_BI_(PBIP/TMDL)-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure_SQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+
+**Frontend & Full-Stack**&nbsp;&nbsp;
+![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend**&nbsp;&nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-
-**Backend**&nbsp;&nbsp;
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=flat-square&logo=socket.io&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
 
-**Databases**&nbsp;&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-
-**Cloud & Data Engineering**&nbsp;&nbsp;
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square&logo=apachespark&logoColor=white)
-![Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white)
-
-**AI & NLP**&nbsp;&nbsp;
+**AI Agents & Applied NLP**&nbsp;&nbsp;
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI Whisper](https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white)
 
-**Tools & Platforms**&nbsp;&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**Languages, DevOps & Security**&nbsp;&nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Systems & Projects
 
-### 🎥 SmartMeet — AI-Powered Conference App
-> A **full-featured video conferencing platform** with real-time AI transcription, smart meeting summaries, and ML-based presence detection.
+### 🗄️ Databricks CDC Lakehouse
+> Production-grade, metadata-driven multi-source **Change Data Capture (CDC) Bronze Lakehouse** running on **Azure Databricks Serverless**, governed by **Unity Catalog** and persisted to **ADLS Gen2**.
 
-| Feature | Detail |
-|---|---|
-| 📹 HD Video | WebRTC peer-to-peer video & audio with screen sharing, grid/speaker views |
-| 🤖 AI Summaries | Auto-generated meeting summaries & action items via Google Gemini |
-| 👤 Face Detection | MediaPipe ML — auto-away detection + missed conversation catch-up |
-| 💬 Live Chat | Real-time messaging with typing indicators and emoji support |
-| 🗄️ Persistence | MongoDB meeting & chat storage, full REST API + WebSocket events |
+- Ingests relational (**Azure SQL, PostgreSQL, MySQL**) and NoSQL (**MongoDB**) sources into **Delta Lake**
+- Granular column-level **schema drift protection** (automatic safe absorption vs. breaking-change halt)
+- Resilient control plane with CDC checkpointing, **row-level DQ quarantine**, and `VACUUM` retention
+- Packaged as a Python wheel via **Databricks Asset Bundles (DABs)** with **GitHub Actions CI/CD** & Microsoft Teams alerting
 
-`React 18` · `Node.js` · `WebRTC` · `Socket.IO` · `MongoDB` · `Google Gemini AI` · `MediaPipe`
+`Azure Databricks` · `Unity Catalog` · `ADLS Gen2` · `Delta Lake` · `Python` · `ADF` · `DABs` · `GitHub Actions`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://smartmeet-zeta.vercel.app)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/smartmeet-ai-conference)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/databricks-cdc-lakehouse)
+
+---
+
+### 📊 E-Commerce Customer & Sales Analytics
+> Public interactive analytics application embedding a live **Databricks AI/BI (Lakeview)** dashboard via server-side OAuth token exchange on Vercel — **no Databricks login required**.
+
+- Server-side **Next.js App Router** token broker executing OAuth `client_credentials` & scoped token exchange
+- Exposes 5 interactive dashboard pages with global filters, executive KPIs, and delivery SLAs
+- Backed by **Unity Catalog** and **Delta Lake** as the single source of truth with zero credential exposure
+
+`Databricks AI/BI` · `Unity Catalog` · `Delta Lake` · `Next.js` · `TypeScript` · `OAuth2` · `Vercel`
+
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://ecommerce-customer-sales-analytics.vercel.app)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/ecommerce-customer-sales-analytics)
+
+---
+
+### 📑 CSV-to-PBIP Compiler Agent
+> AI agent that profiles CSV, TSV, or Parquet datasets and compiles them into a validated, Git-ready **Power BI Project (PBIP)** with a star-schema **TMDL** semantic model, **DAX** measures, and **PBIR** report.
+
+- Enforces a strict **Spec → Compiler → Validator** architecture so LLMs never emit raw TMDL/PBIR JSON
+- Deterministic profiler with PII masking feeds **Pydantic** JSON specs to specialized LLM agents
+- Automated validation gate checks schema, TMDL integrity, DAX linting, and visual layout with a retry loop
+
+`Python` · `Pydantic` · `Power BI PBIP` · `TMDL` · `DAX` · `PBIR` · `Anthropic API`
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/csv-to-pbip)
+
+---
+
+### 🤖 Toolkit Readiness Research Agent
+> Autonomous research agent evaluating **100 SaaS applications** for AI agent toolkit readiness — scoring API access, auth methods, **MCP availability**, and buildability with verbatim evidence grounding.
+
+- Evaluated 100 SaaS platforms: identified **76 buildable today** and **62 existing MCP implementations**
+- **73 of 100** quotes string-matched verbatim against official documentation for auditability
+- Benchmarked against 30 hand-labeled ground-truth apps with GitHub Actions single-app evaluation workflow
+
+`Python` · `Google Gemini AI` · `MCP` · `GitHub Actions` · `Vercel`
+
+[![Live Platform](https://img.shields.io/badge/Live_Platform-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://toolkit-readiness-agent.vercel.app)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/toolkit-readiness-agent)
 
 ---
 
 ### 🎧 HearTogether — Real-Time Audio Sharing *(Published Research)*
 > Broadcast audio instantly over the web. **One device streams; everyone listens** through their own headphones — zero Bluetooth, zero extra hardware. **Published in IJARETY (IF: 8.152).**
 
-| Feature | Detail |
-|---|---|
-| 📡 Audio Capture | Browser Tab Audio (`getDisplayMedia`) or Microphone (`getUserMedia`) |
-| 🔗 Instant Sharing | Unique 7-character room code + QR code generated on demand |
-| 🔐 Auth & Sessions | Google OAuth 2.0 with JWT sessions + Redis-backed session management |
-| ⚡ Scalable Backend | Redis Pub/Sub messaging + distributed rate limiting for room orchestration |
-| 🌐 P2P Transport | WebRTC direct audio + STUN/TURN ICE config for reliable NAT traversal |
-| 🛡️ Security | Helmet headers, CORS restriction, rate limiting, stale-room cleanup |
+- Sub-second latency **WebRTC P2P** multi-listener audio mesh with STUN/TURN NAT traversal
+- **Redis** Pub/Sub signaling, session management, and distributed rate limiting
+- **Google OAuth 2.0** with JWT sessions, live emoji reactions, and synchronous host–listener chat
 
-`React` · `Vite` · `TailwindCSS` · `Node.js` · `Socket.IO` · `WebRTC` · `Redis` · `JWT` · `Google OAuth`
+`React 18` · `Vite` · `TailwindCSS` · `Node.js` · `Socket.IO` · `WebRTC` · `Redis` · `Google OAuth`
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://hear-together-ten.vercel.app/)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/HearTogether)
 
 ---
 
 ### 🌻 VARNA — Offline Voice Assistant
-> A **100% offline, privacy-first** Windows voice assistant powered by OpenAI Whisper and a 4-layer NLP pipeline. *Your voice, your control, your data.*
+> A **100% offline, privacy-first** Windows desktop voice assistant delivering **1–2s local response latency** powered by OpenAI Whisper and a 4-layer NLP pipeline.
 
-| Feature | Detail |
-|---|---|
-| 🎤 Offline STT | OpenAI Whisper or Vosk — no internet, no cloud, no data collection |
-| 🧠 4-Layer NLP | Exact → Fuzzy → Phonetic → Semantic matching with weighted scoring |
-| 🛡️ Safety | 4-gate validation + command sandboxing (whitelist-only execution) |
-| 🖥️ System Control | Open/close any app, smart window & tab control, 40+ keyboard commands |
-| ⚡ Performance | Threaded execution, interruptible TTS, startup prewarming, accent support |
-| 📦 Packaged | Inno Setup installer + system tray interface for seamless UX |
+- Offline STT (**OpenAI Whisper / Vosk**) — zero cloud calls, zero data collection
+- **4-Layer NLP**: Exact → Fuzzy → Phonetic → Semantic matching with weighted scoring
+- **4-Gate Safety** + sandboxed PowerShell execution controlling **160+ system commands**
 
-`Python` · `OpenAI Whisper` · `PyAutoGUI` · `pyttsx3` · `NLP Pipelines` · `Sentence Transformers` · `Windows OS`
+`Python` · `OpenAI Whisper` · `Vosk` · `Sentence Transformers` · `PyAutoGUI` · `PowerShell` · `Inno Setup`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=githubpages&logoColor=white)](https://nandan-k-s-27.github.io/varna-voice-assistant)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/varna-voice-assistant)
+[![Live Demo](https://img.shields.io/badge/Documentation-00C7B7?style=for-the-badge&logo=githubpages&logoColor=white)](https://nandan-k-s-27.github.io/varna-voice-assistant)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/varna-voice-assistant)
 
 ---
 
-### 🎬 YouTube AI Analyzer
-> An intelligent pipeline that transforms any YouTube video into **AI-generated summaries, mind maps, and quizzes** using Google Gemini + Flask.
+### 🎥 SmartMeet — AI-Powered Conference App
+> AI-enhanced video conferencing platform with **WebRTC** HD video calls, **Google Gemini AI** automated meeting summaries, and **MediaPipe** computer-vision presence detection.
 
-| Feature | Detail |
-|---|---|
-| 📝 AI Summary | Adjustable length (10–50%), cached with SQLite TTL |
-| 🗺️ Mind Map | Mermaid-format visual maps generated from transcript |
-| 📋 Quiz | Auto-generated Q&A from video content |
-| 🔌 Chrome Extension | In-browser video analysis without leaving the tab |
-| ⚡ Real-time Updates | Socket.IO processing progress indicators |
+`React 18` · `WebRTC` · `Socket.IO` · `Node.js` · `MongoDB` · `Google Gemini AI` · `MediaPipe`
 
-`Python` · `Flask` · `Google Gemini API` · `yt-dlp` · `Socket.IO` · `SQLite`
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://smartmeet-zeta.vercel.app)&nbsp;[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/smartmeet-ai-conference)
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27/youtube-ai-analyzer)
+---
+
+### 📦 More Repositories
+
+| Repository | Description | Stack |
+|---|---|---|
+| [pure-incremental-data-ingestion-using-watermark](https://github.com/Nandan-k-s-27/pure-incremental-data-ingestion-using-watermark) | Multi-source pure incremental Bronze ingestion on Azure Databricks Serverless & Unity Catalog using high-watermark tracking & Delta MERGE | `Azure Databricks` · `Unity Catalog` · `Delta Lake` |
+| [incremental-and-full-load-data-ingestion-using-watermark](https://github.com/Nandan-k-s-27/incremental-and-full-load-data-ingestion-using-watermark) | Metadata-driven incremental & full-load ingestion pipeline with ADF orchestration, schema drift governance & DQ quarantine | `ADF` · `Azure Databricks` · `ADLS Gen2` |
+| [youtube-ai-analyzer](https://github.com/Nandan-k-s-27/youtube-ai-analyzer) | Transforms YouTube videos into AI summaries, Mermaid mind maps & quizzes via web app + MV3 Chrome Extension | `Python` · `Flask` · `Gemini AI` · `Socket.IO` |
+| [capgemini-exceller-game](https://github.com/Nandan-k-s-27/capgemini-exceller-game) | 7 interactive cognitive games simulating gamified recruitment assessments | `React` · `Vite` · `TailwindCSS` |
+| [saas-dashboard-nextjs](https://github.com/Nandan-k-s-27/saas-dashboard-nextjs) | Full-stack ready SaaS frontend with auth, user management & Figma-to-code UI | `Next.js 16` · `TypeScript` · `TailwindCSS` |
+| [AI-chat-interface](https://github.com/Nandan-k-s-27/AI-chat-interface) | Minimal glassmorphism chat input with auto-resize, async loading & animated thinking states | `React` · `shadcn/ui` · `TypeScript` |
 
 ---
 
@@ -181,21 +206,26 @@ I'm passionate about the intersection of **real-time distributed systems**, **AI
 >
 > 📖 *IJARETY, Vol. 13, Issue 1, Jan–Feb 2026* &nbsp;|&nbsp; Impact Factor: **8.152**
 
-[![View Paper](https://img.shields.io/badge/View_Paper-FF6B6B?style=for-the-badge&logo=googledocs&logoColor=white)](https://ijarety.in)
+[![Live System](https://img.shields.io/badge/Live_System-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://hear-together-ten.vercel.app/)&nbsp;[![View Paper](https://img.shields.io/badge/View_Paper-FF6B6B?style=for-the-badge&logo=googledocs&logoColor=white)](https://ijarety.in)
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-| Category / Event | Details |
-|---|---|
-| 🥇 **Hackathon Winner** | **1st Place** — Full-Stack E-Commerce Hackathon; designed and delivered an end-to-end platform using React (Vite), Node.js, Express, and MongoDB Atlas |
-| 🚀 **MSME Hackathon** | Advanced to the college round with **"Waste2Worth"**, focused on reducing carbon footprints through sustainable waste management |
-| 💻 **ByteBattle 2026** | Competed in *The Ultimate Coding Showdown* organized by InfoTechiezz via Unstop, showcasing problem-solving and competitive programming skills |
-| 🌐 **Tata Elxsi Teleport S3** | Participated in Tata Elxsi's *Teleport Season 3* Hackathon, collaborating on innovative, technology-driven solutions |
-| 🎤 **Project Exhibition** | Showcased **SmartMeet** and **YouTube AI Analyzer** at the Department-level Project Exhibition |
-| 📜 **Java Certification** | *Learn Java Programming: Beginner to Master* — Udemy |
-| 🤖 **Machine Learning** | *Machine Learning Course* — Infosys Springboard |
+| Credential / Achievement | Issuer / Event | Date / Details |
+|---|---|---|
+| 🏅 **Microsoft Certified: Fabric Data Engineer Associate** | Microsoft | Nov 2026 · ID: `446B568BE0D7FB59` |
+| 📊 **SQL Analytics on Databricks** | Databricks Academy | Dec 2026 |
+| 📈 **AI/BI for Data Analysts** | Databricks Academy | Dec 2026 |
+| ⚙️ **DevOps Essentials for Data Engineering** | Databricks Academy | Nov 2026 |
+| 🔥 **Apache Spark Declarative Pipelines** | Databricks Academy | Nov 2026 |
+| 🚀 **Deploy Workloads with Lakeflow Jobs** | Databricks Academy | Nov 2026 |
+| 🔄 **Data Ingestion with Lakeflow Connect** | Databricks Academy | Nov 2026 |
+| 🥇 **1st Place — Full-Stack E-Commerce Hackathon** | Hackathon Champion | React (Vite), Node.js, Express, MongoDB Atlas |
+| 🌐 **TelipOrt Season 3 — Innovation Challenge** | Tata Elxsi | Jun 2026 · Team The Cohort |
+| 🤖 **The GPT Challenge** | Singularity Tech & Media | Mar 2026 · ID: `SGY-TGC-0923` |
+| 🚀 **MSME Hackathon — College Round Qualifier** | MSME | *"Waste2Worth"* sustainable waste management |
+| 💻 **ByteBattle 2026** | InfoTechiezz (Unstop) | Competitive programming showdown |
 
 ---
 
@@ -213,18 +243,15 @@ I'm passionate about the intersection of **real-time distributed systems**, **AI
 
 </div>
 
-> [!NOTE]
-> The public streak card service can lag because it uses GitHub contribution data, which is reported in UTC and can be cached before it refreshes. For the most accurate and fastest updates, self-host the streak card and disable cache in your deployment.
-
 ---
 
 ## 🤝 Connect with Me
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-nandanks.me-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://nandanks.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandanks2003)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandan-k-s-27)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://nandanks.me)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandanks016@gmail.com)
 
 </div>
