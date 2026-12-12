@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=820&lines=Hey+there!+I'm+Nandan+K+S+%F0%9F%91%8B;Software+%26+Data+Engineer+%7C+MCA+Graduate;Microsoft+Certified+Fabric+Data+Engineer+Associate;Azure+Databricks+%E2%80%A2+Lakehouse+Pipelines+%E2%80%A2+AI+Agents;Full-Stack+WebRTC+%26+Real-Time+Systems;Published+Researcher+%7C+Hackathon+Winner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Nandan+K+S+%F0%9F%91%8B;Software+%26+Data+Engineer+%7C+MCA+Grad;Microsoft+Fabric+Data+Engineer;Azure+Databricks+%E2%80%A2+Lakehouse+%E2%80%A2+AI;Full-Stack+%E2%80%A2+WebRTC+%E2%80%A2+Real-Time;Published+Researcher+%7C+Builder" alt="Typing SVG" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Nandan-k-s-27&label=Profile+Views&color=6366f1&style=flat-square)](https://github.com/Nandan-k-s-27)
 [![Portfolio](https://img.shields.io/badge/Portfolio-nandanks.me-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://nandanks.me)
