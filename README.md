@@ -20,7 +20,7 @@ I engineer **cloud data lakehouses**, **AI-powered analytics & BI compilers**, a
 
 - 🎓 **Education** — MCA (2024–2026, CGPA: 8.88), CMR Institute of Technology, Bengaluru | BCA (2021–2024, CGPA: 7.93), GFGC Thirthahalli
 - 🏅 **Certification** — **Microsoft Certified: Fabric Data Engineer Associate** + **6 Databricks Academy Credentials**
-- 💼 **Experience** — Software Development Intern @ **Bandhan Technologies** *(Apr–Oct 2026)* & Full Stack Developer Intern @ **UnicornReady** *(Jan–Apr 2026)*
+- 💼 **Experience** — Software Development Engineer Intern @ **Bandhan Technologies** *(Apr–Oct 2026)* & Software Development Engineer Intern @ **UnicornReady** *(Jan–Apr 2026)*
 - 📰 **Published Researcher** — *HearTogether*, published in **IJARETY** *(Vol. 13, Issue 1, 2026 | Impact Factor: 8.152)*
 - 🏆 **Hackathon Winner** — 1st Place at Full-Stack E-Commerce Hackathon (React, Node.js, MongoDB Atlas)
 - 📍 **Location & Availability** — Bengaluru, India · Open to **Data & Software Engineering** roles
@@ -29,21 +29,29 @@ I engineer **cloud data lakehouses**, **AI-powered analytics & BI compilers**, a
 
 ## 💼 Experience
 
-### 🏢 Software Development Intern — Bandhan Technologies, Bengaluru
+### 🏢 Software Development Engineer Intern — Bandhan Technologies, Bengaluru, India
 *April 2026 – October 2026 · Cloud & Data Engineering*
 
-- Designed a proof-of-concept **cloud data warehouse** using **Azure Data Factory (ADF)** and **Azure Databricks** to automate ingestion, transformation, and storage in a structured **Bronze/Silver** architecture.
+- Designed a **cloud data warehouse** using **Azure Data Factory (ADF)** and **Azure Databricks** to automate ingestion, transformation, and storage in a structured **Bronze/Silver** architecture.
 - Defined **weekday incremental** and **weekend full-load** extraction pipelines using watermark columns and change-tracking mechanisms orchestrated via scheduled ADF triggers.
 - Built **Databricks notebooks** for schema validation, file format standardization (**Parquet / Delta Lake**), data quality checks, and partitioning optimization on **Azure Data Lake Storage Gen2 (ADLS Gen2)**.
-- Implemented logging, automated retry mechanisms, and failure alerts via **Azure Monitor** and Databricks job telemetry.
-- Enforced enterprise security best practices including **Azure RBAC** for workspace access governance and **Azure Key Vault** for secrets management.
+- Implemented logging, automated retry mechanisms, and failure alerts to support reliable pipeline monitoring through **Azure Monitor** and Databricks job telemetry.
+- Enforced enterprise security best practices including **Azure RBAC** for workspace access governance and **Azure Key Vault** for credentials/secrets management.
 
-### 🏢 Full Stack Developer Intern — UnicornReady, Bengaluru *(Remote)*
+`Azure Data Factory` · `Azure Databricks` · `ADLS Gen2` · `Delta Lake` · `Apache Parquet` · `Azure Key Vault` · `Azure Monitor` · `Azure RBAC` · `Python / PySpark`
+
+### 🏢 Software Development Engineer Intern — UnicornReady, Bengaluru, India *(Remote)*
 *January 2026 – April 2026 · Full-Stack Web Engineering*
 
-- Developed and shipped full-stack web features in a remote agile sprint environment, building responsive **React** interfaces and **Node.js / Express** RESTful APIs.
-- Collaborated during sprint planning and code reviews to maintain modular component architecture and performance benchmarks.
-- Integrated external service APIs and optimized database queries for reliable client–server data delivery.
+> **Project:** IPF NGO Job Portal - Role-Based Workforce & Hiring Platform
+
+- Built a full-stack, multi-role job portal (**Admin, Ambassador, Job Seeker**) using **Node.js**, **Express 5**, **MongoDB/Mongoose**, and a modular **Vanilla JavaScript/HTML5/CSS3** single-page application.
+- Engineered a moderated hiring workflow with **JWT authentication**, **bcrypt** password hashing, **role-based access control (RBAC)**, and workflow guards governing account approval, job moderation, and multi-stage application reviews.
+- Implemented secure resume uploads (**PDF, DOC, DOCX**) using **Multer** memory storage and **AWS S3** object storage with MIME-type and file-extension validation plus drag-and-drop UI support.
+- Optimized backend and database performance by replacing N+1 applicant-count queries with **MongoDB aggregation pipelines**, adding compound indexes, and using atomic status updates with server-side pagination and debounced search.
+- Hardened security and reliability with **Helmet** HTTP headers, tiered API/auth rate limiting, **CORS** allowlisting, **XSS** output escaping, graceful shutdown handling, and automated unit/API tests using **Node.js**.
+
+`Node.js` · `Express.js` · `MongoDB` · `Mongoose (or NoSQL)` · `JavaScript` · `HTML5` · `Cascading Style Sheets (CSS)` · `REST APIs` · `JSON Web Token (JWT)` · `Amazon S3` · `Role-Based Access Control (RBAC)` · `Web Application Security` · `Full-Stack Development` · `Back-End Web Development` · `Database Design` · `Software Testing` · `Git` · `GitHub`
 
 ---
 
